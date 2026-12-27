@@ -1,0 +1,7 @@
+Cloyuri OS for Android 17
+
+Source path tools/extract-utils
+
+Preserve all original licenses and notices. Cloyuri contributions use Apache-2.0
+unless specified separately. Device-specific binaries and signing credentials
+are external build inputs.
